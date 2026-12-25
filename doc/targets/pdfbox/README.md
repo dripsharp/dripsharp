@@ -1,5 +1,7 @@
 # PdfCarton Target
 
+> Note: this one is now ejected, and we are improving it independently from the source.
+
 ## Target
 
 The source product is the latest stable Apache PDFBox release. The destination
